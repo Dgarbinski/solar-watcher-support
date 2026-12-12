@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1821">
+  <meta name="description" content="Support for Solar Watcher: connect an EPEVER controller, understand battery readings, manage charging settings, and restore your purchase.">
+  <link rel="canonical" href="https://dgarbinski.github.io/solar-watcher-support/">
+  <link rel="stylesheet" href="styles.css">
+  <title>Solar Watcher Support</title>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top"><div class="wrap nav">
+    <a class="brand" href="./" aria-label="Solar Watcher home"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#0d2233"/><circle cx="29" cy="11" r="6" fill="#fbc94a"/><path d="M5 21h27l3 13H2z" fill="#2172bb" stroke="#9bdbfa" stroke-width="1.5"/><path d="M12 21 9 34m9-13-1 13m8-13 1 13M4 27h30" stroke="#0d2233" stroke-width="1.5"/></svg>Solar Watcher</a>
+    <nav aria-label="Main navigation"><a href="./">Support</a><a href="privacy.html">Privacy Policy</a><a href="mailto:dgarbinski@gmail.com?subject=Solar%20Watcher%20support">Email us</a></nav>
+  </div></header>
+  <main id="main">
+    <section class="hero"><div class="wrap hero-inner"><p class="eyebrow">Solar Watcher / Support</p><h1>Help with your <span>solar setup.</span></h1><p class="lead">Connect your EPEVER controller, read live solar and battery measurements, review charging settings, and keep your local history in one place.</p><a class="button" href="mailto:dgarbinski@gmail.com?subject=Solar%20Watcher%20support">Email support</a></div></section>
+    <section class="section"><div class="wrap"><h2>Get help</h2><p class="intro">Email <a href="mailto:dgarbinski@gmail.com?subject=Solar%20Watcher%20support">dgarbinski@gmail.com</a>. Include your controller model, Bluetooth or Wi-Fi adapter model, iPhone or iPad model, iOS version, and the steps that led to the problem. You can copy connection diagnostics from the app; review them before sending because they may contain device names or local network details.</p>
+      <div class="grid">
+        <article class="card"><h3>Connect a controller</h3><p>Solar Watcher currently uses the EPEVER controller register map. The Tracer6415AN with an eBox BLE adapter is a tested setup. Other controller brands and adapters are not guaranteed to work.</p><ul><li>Power the controller and adapter, then allow Bluetooth access.</li><li>Open Devices in the app and select the adapter. The app remembers the last connection.</li><li>For a Wi-Fi bridge, enter its local address, port, Modbus framing, and unit address.</li></ul></article>
+        <article class="card"><h3>If connection fails</h3><p>Make sure the adapter is powered and nearby. Close other apps that may be connected to it. For Wi-Fi, connect your phone to the same local network and verify the bridge address and port. The app’s Settings → Connection diagnostics can help identify a protocol or adapter problem.</p></article>
+        <article class="card"><h3>Battery charge percentage</h3><p>The percentage comes from the charge controller. With LiFePO₄ batteries and no shunt, it may be inaccurate while charging or under load. Use it as an estimate, and follow your battery maker’s limits for charging and discharge.</p></article>
+        <article class="card"><h3>Battery settings and profiles</h3><p>Open Battery settings from the dashboard and read the controller’s current values before changing anything. Compare a profile with the specifications for your exact battery model. After sending, Solar Watcher reads the settings back to check the result.</p></article>
+        <article class="card"><h3>Trial and purchase</h3><p>The app offers seven days of free access from first launch, then a one-time unlock. To restore an existing purchase, tap Restore Purchases on the paywall or in Settings while signed into the Apple Account used to buy it. If the purchase does not appear, email support.</p></article>
+        <article class="card"><h3>History and layout</h3><p>Controller history is stored on your device when you name a controller profile. You can delete saved history in History. Dashboard section visibility and order are saved on your device and can be changed in Settings and on the dashboard.</p></article>
+      </div>
+      <p class="notice" style="margin-top:1.5rem">Solar Watcher is a monitoring aid. Verify important electrical or battery decisions against your controller and battery manuals.</p>
+    </div></section>
+    <section class="section"><div class="wrap"><h2>Privacy</h2><p class="intro">See what the app stores on your device, how Apple handles purchases, and what happens when you contact support.</p><a class="button" href="privacy.html">Read the Privacy Policy</a></div></section>
+  </main>
+  <footer class="foot"><div class="wrap"><p>© 2026 Don Garbinski · Solar Watcher</p><nav aria-label="Footer"><a href="./">Support</a><a href="privacy.html">Privacy Policy</a><a href="mailto:dgarbinski@gmail.com?subject=Solar%20Watcher%20support">Contact</a></nav></div></footer>
+</body>
+</html>
